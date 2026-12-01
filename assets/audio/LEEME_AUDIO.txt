@@ -1,0 +1,44 @@
+================================================================================
+CARPETA DE AUDIO PERSONALIZADO (.mp3) — NO EXIT (BETA)
+================================================================================
+Coloca tus archivos .mp3 en estas subcarpetas con los nombres exactos
+(respetando mayuscula inicial).
+Mientras no existan, el juego usa Web Audio API automaticamente sin errores.
+Todos los .mp3 se reproducen completos (sin cortes).
+
+Enemigos (assets/audio/Enemigos/):
+  assets/audio/Enemigos/Caminador.mp3
+  assets/audio/Enemigos/Seguidora.mp3
+  assets/audio/Enemigos/Mirador.mp3
+  assets/audio/Enemigos/Corredor.mp3
+  assets/audio/Enemigos/Persecusion.mp3
+  assets/audio/Enemigos/Screamer.mp3
+  assets/audio/Enemigos/Screamer2.mp3
+  assets/audio/Enemigos/Screamer3.mp3
+
+Fondo (reproduccion aleatoria de 1 pista a la vez con rotacion):
+  assets/audio/Fondo/Fondo1.mp3
+  assets/audio/Fondo/Fondo2.mp3
+  assets/audio/Fondo/Fondo3.mp3
+
+HUD / Menus (assets/audio/Hud/):
+  assets/audio/Hud/Cursor1.mp3       (mover/hover de cursor)
+  assets/audio/Hud/Cursor2.mp3       (confirmar/aceptar)
+  assets/audio/Hud/Cursor3.mp3       (volver/cancelar/salir)
+  assets/audio/Hud/Inicio -> usar exactamente:
+  assets/audio/Hud/Iniciar.mp3       (golpe al darle a JUGAR / iniciar partida)
+  assets/audio/Hud/Menu.mp3          (musica del menu en loop)
+
+Jugador (assets/audio/Jugador/):
+  assets/audio/Jugador/Grito1.mp3 .. Grito4.mp3   (colapso/derrota)
+  assets/audio/Jugador/Pasos.mp3                  (pasos al caminar)
+  assets/audio/Jugador/Respiracion.mp3            (respiracion con pausas)
+
+Otros (assets/audio/Otros/):
+  assets/audio/Otros/Abrir puertas.mp3
+  assets/audio/Otros/Cerrar nota.mp3
+  assets/audio/Otros/Coger nota.mp3
+  assets/audio/Otros/Dejar llave.mp3
+  assets/audio/Otros/Dejar.mp3
+  assets/audio/Otros/Innalador.mp3
+  assets/audio/Otros/Pildoras.mp3

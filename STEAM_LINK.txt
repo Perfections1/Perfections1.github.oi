@@ -1,0 +1,4 @@
+# Pega aqui el enlace completo de Steam de tu juego cuando lo publiques (ejemplo: https://store.steampowered.com/app/000000/NO_EXIT/).
+# Las lineas que empiezan con # se ignoran automaticamente.
+# Si lo dejas vacio, el boton de Steam en el menu no dara ningun error.
+

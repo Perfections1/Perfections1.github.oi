@@ -1,0 +1,66 @@
+================================================================================
+NO EXIT (BETA) — GUIA COMPLETA DE PERSONALIZACION (BETA TESTING BUILD)
+================================================================================
+
+Este proyecto esta organizado en carpetas limpias de HTML5 / Canvas / JS clasico
+sin modulos ES ni servidores complejos. Puedes abrir index.html directamente desde
+tu PC (file://) sin bloqueos CORS ni errores.
+
+--------------------------------------------------------------------------------
+1. ESTRUCTURA DEL PROYECTO
+--------------------------------------------------------------------------------
+- index.html                -> Advertencia negra no saltable de fotosensibilidad,
+                               intro moderna de creador (aln), menu de escopofobia
+                               con EXIT/NO + BETA y 3 botones (JUGAR, OPCIONES, SALIR)
+                               + enlace Steam, bolsa 6 slots con COMBINAR, plano SH,
+                               cargas limpias en negro y cinematica fullscreen.
+- CREATOR_CONFIG.json       -> Nombre del creador ("creatorName": "aln") y ruta de
+                               su icono ("creatorIcon": "./assets/sprites/creator_icon.png").
+- STEAM_LINK.txt            -> Enlace de Steam para el boton discreto del menu.
+- FECHA_LANZAMIENTO.txt     -> Fecha visible al cierre de la beta.
+- /css/style.css            -> Estetica PS1/Lo-Fi blanco y negro, pantallas de carga
+                               100% negro con fade lento, hojas rasgadas limpias.
+- /js/options.js            -> CONFIG_BASE (CREATOR_CONFIG_DEFECTO, STEAM_LINK_DEFECTO,
+                               AUDIO_RUTAS), DIFICULTADES, TRADUCCIONES (es/en/ja).
+- /js/audio.js              -> Soporte automatico para MP3 en /assets/audio/ (sin
+                               recortar SFX) con respaldo Web Audio PS1.
+- /js/loot.js               -> Inventario de 6 slots + COMBINAR:
+                               Pildora (-20), Pastillero (-45), Inhalador (0),
+                               Nebulizador (0 + 8s de escudo de calma).
+- /js/mapUI.js              -> Plano crudo estilo Silent Hill (mapas 56x36 sin marcador).
+- /js/cutscene.js           -> Cargas pausadas en negro, lectura de CREATOR_CONFIG.json,
+                               STEAM_LINK.txt y FECHA_LANZAMIENTO.txt, y screamer final
+                               palido con ojos y boca totalmente negros sin dientes.
+- /js/game.js               -> Colegio nocturno de ninos pequenos (mesitas, cubiculos,
+                               bloques, dibujos), 4 enemigos humanos anormales sin
+                               dientes y fondo del menu centrado en escopofobia.
+- /js/menu.js & /js/main.js -> Maquina de estados completa (warning -> creator_intro ->
+                               title -> juego), interaccion F y COMBINAR en bolsa.
+- /assets/sprites/          -> PNGs opcionales (incluye creator_icon.png y checkpoint.png).
+- /assets/audio/            -> Carpetas preparadas para tus MP3 (Enemigos, Fondo, Hud,
+                               Jugador, Otros, Song Menu.mp3, Screamer.mp3, etc.).
+
+--------------------------------------------------------------------------------
+2. COMO CAMBIAR LOS SPRITES (/assets/sprites/)
+--------------------------------------------------------------------------------
+Guarda tus PNGs dentro de /assets/sprites/ con estos nombres exactos:
+
+  creator_icon.png    -> Tu icono de creador en la intro ("aln")
+  player.png          -> Protagonista nina de pocos pixeles
+  sprite1.png         -> Enemigo 1 (EL CAMINADOR)
+  sprite2.png         -> Enemigo 2 (LA SEGUIDORA)
+  sprite3.png         -> Enemigo 3 (EL MIRADOR)
+  sprite4.png         -> Enemigo 4 (EL CORREDOR)
+  checkpoint.png      -> Icono propio del Checkpoint al llegar al Subsuelo
+  exit.png            -> Puerta doble de salida final (Subsuelo)
+  stairs.png          -> Escalera destacada en la zona metalica del Piso 1
+  safezone.png        -> Zona de respiro
+  map_item.png        -> Mapa del piso sobre una mesa infantil
+  loot.png            -> Sprite generico opcional
+
+--------------------------------------------------------------------------------
+3. COMO ANADIR TU AUDIO MP3 (/assets/audio/)
+--------------------------------------------------------------------------------
+Revisa los archivos LEEME_AUDIO.txt / PON_AQUI.txt dentro de /assets/audio/.
+El juego detecta automaticamente los MP3 disponibles sin recortar ningun efecto.
+================================================================================

@@ -1,0 +1,5 @@
+# Escribe la fecha de lanzamiento del juego completo en la linea de abajo.
+# Las lineas que empiezan con # se ignoran automaticamente.
+# Si dejas el archivo vacio, la pantalla final mostrara un aviso por defecto.
+
+2027

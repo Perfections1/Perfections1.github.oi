@@ -1,0 +1,6 @@
+{
+  "name": "SIN SALIDA",
+  "description": "Juego corto de terror psicológico lo-fi en blanco y negro sobre ansiedad social en los pasillos de un colegio oscuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

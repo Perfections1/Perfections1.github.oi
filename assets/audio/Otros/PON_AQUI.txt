@@ -1,0 +1,8 @@
+Coloca aqui:
+- Abrir puertas.mp3
+- Cerrar nota.mp3
+- Coger nota.mp3
+- Dejar llave.mp3
+- Dejar.mp3
+- Innalador.mp3
+- Pildoras.mp3

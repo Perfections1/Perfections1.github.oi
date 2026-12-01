@@ -1,0 +1,17 @@
+Coloca aqui tus sprites en formato PNG (fondo transparente recomendado):
+
+- creator_icon.png   -> Icono del creador en la pantalla de presentacion ("aln")
+- player.png         -> Protagonista (nina de pocos pixeles mirando abajo)
+- sprite1.png        -> Enemigo 1 (EL CAMINADOR - patrulla pasillos sin cruzar puertas)
+- sprite2.png        -> Enemigo 2 (LA SEGUIDORA - persigue dentro de su zona)
+- sprite3.png        -> Enemigo 3 (EL MIRADOR - figura quieta mirando desde la sombra)
+- sprite4.png        -> Enemigo 4 (EL CORREDOR - acechante veloz y espasmodico)
+- checkpoint.png     -> Icono propio de checkpoint al bajar al Subsuelo (Capitulo II)
+- exit.png           -> Puerta doble de salida final (Subsuelo)
+- stairs.png         -> Escalera destacada que baja al Subsuelo
+- safezone.png       -> Zona de respiro
+- map_item.png       -> Mapa dejado sobre una mesa infantil
+- loot.png           -> Sprite opcional (las pildoras, pastilleros, inhaladores y nebulizadores tienen dibujo propio)
+
+Mientras no existan estos archivos, el juego dibuja placeholders PS1
+en blanco y negro automaticamente sin dar errores ni bloqueos en file://.
